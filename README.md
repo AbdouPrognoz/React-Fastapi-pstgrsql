@@ -1,3 +1,5 @@
+App created in under 3 hours 
+
 # React Frontend + FastAPI Backend
 
 A full-stack application with a React frontend and FastAPI backend.
